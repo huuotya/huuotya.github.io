@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://huuotya.github.io/hCq/sitemap.txt
